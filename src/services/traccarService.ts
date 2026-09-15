@@ -1,3 +1,7 @@
+/*
+ * Traccar Mod · Desenvolvido por Alequizao <alequizao.dev@gmail.com>
+ * https://github.com/alequizao · © 2026 Alequizao. Todos os direitos reservados.
+ */
 import axios from 'axios';
 import { API_CONFIG, API_ENDPOINTS } from '../config/api';
 import type { Device, Position, User, Command, SummaryReport } from '../types';

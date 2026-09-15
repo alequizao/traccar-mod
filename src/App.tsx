@@ -1,3 +1,7 @@
+/*
+ * Traccar Mod · Desenvolvido por Alequizao <alequizao.dev@gmail.com>
+ * https://github.com/alequizao · © 2026 Alequizao. Todos os direitos reservados.
+ */
 import React, { useState } from 'react';
 import { Login } from './components/Login';
 import { Dashboard } from './components/Dashboard';

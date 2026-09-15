@@ -1,3 +1,7 @@
+/*
+ * Traccar Mod · Desenvolvido por Alequizao <alequizao.dev@gmail.com>
+ * https://github.com/alequizao · © 2026 Alequizao. Todos os direitos reservados.
+ */
 import React from 'react';
 import { Navigation, Radio, Activity, Map, FileText } from 'lucide-react';
 import type { Device } from '../types';
